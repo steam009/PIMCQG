@@ -47,7 +47,7 @@ echo ""
 # ======================================================================
 
 # Define physical DPU configurations to test (perf mode only)
-DPU_CONFIGS=(2560)
+DPU_CONFIGS=(64)
 
 # Define virtual DPU count (perf mode: for load balancing simulation)
 VIRTUAL_DPU_CONFIGS=(2560)
